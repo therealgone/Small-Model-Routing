@@ -1,0 +1,11 @@
+routes:
+  - name: math
+    description: Solving math problems, arithmetic, algebra, word problems, and step-by-step calculations
+  - name: code
+    description: Writing, debugging, explaining, or optimizing programs in any programming language
+  - name: science
+    description: Questions about physics, chemistry, biology, and other natural sciences
+  - name: medical
+    description: Health, symptoms, medicines, anatomy, and clinical questions
+  - name: general
+    description: General knowledge, history, writing, advice, and everyday questions

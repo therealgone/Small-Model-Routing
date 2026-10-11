@@ -3,7 +3,7 @@ import requests
 import yaml
 
 
-ROUTER_URL = "http://localhost:8082/v1/chat/completions"
+ROUTER_URL = "http://localhost:8080/v1/chat/completions"
 path = "config/routes.yaml"
 
 def load_routes():
@@ -49,6 +49,7 @@ def build_prompt(routes:list , user_message:str):
 def classify(user_message:str): 
     prompt = build_prompt(load_routes() , user_message )
     payload = {
+        "model":"router",
         "messages":[{"role":"user","content":prompt}],
         "temperature": 0,
         "max_tokens": 50,
@@ -65,5 +66,4 @@ def classify(user_message:str):
         return "other"
 
 
-
-    
+classify("give me code to add two number")

@@ -1,0 +1,25 @@
+models:
+  "router":
+    cmd: llama-server --port ${PORT} -hf katanemo/Arch-Router-1.5B.gguf:Q4_K_M -c 4096
+
+  "math":
+    cmd: llama-server --port ${PORT} -m C:/models/deepseek-r1-distill-qwen-1.5b-q4.gguf -c 4096
+    ttl: 120
+
+  "code":
+    cmd: llama-server --port ${PORT} -m C:/models/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf -c 4096
+    ttl: 120
+
+groups:
+  "always-on":
+    swap: false
+    persistent: true
+    members:
+      - "router"
+
+  "specialists":
+    swap: true
+    exclusive: false
+    members:
+      - "math"
+      - "code"

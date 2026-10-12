@@ -61,9 +61,9 @@ def classify(user_message:str):
     text = response.json()["choices"][0]["message"]["content"]
     print("raw router output:", text)
     try:
+        text=text.replace("'",'"')
         return json.loads(text)["route"]
     except (json.JSONDecodeError,KeyError):
         return "other"
 
 
-classify("give me code to add two number")

@@ -7,7 +7,7 @@ models:
     ttl: 120
 
   "code":
-    cmd: llama-server --port ${PORT} -m C:/models/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf -c 4096
+    cmd: llama-server --port ${PORT} -hf alphaduriendur/Qwen2.5-Coder-1.5B-Instruct-Q4_K_M-GGUF:Q4_K_M -c 4096
     ttl: 120
 
 groups:

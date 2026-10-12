@@ -1,8 +1,10 @@
-DEFAULT_MODEL = ""
+DEFAULT_MODEL = "" #Need to add 
 model = ["math","code","science","medical"]
 def pick_model(route):
-    for route in model: 
-        if route == model:
-            return model 
+    for name in model: 
+        if name == route:
+            return name 
 
-pick_model("math")
+
+
+

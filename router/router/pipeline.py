@@ -9,4 +9,3 @@ def ans(qustion:str):
     return ask_model(model,qustion)
 
 
-ans("Wrtie me a python function to add two list")

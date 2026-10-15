@@ -8,4 +8,4 @@ def ans(qustion:str):
     return ask_model(model,qustion)
 
 if __name__ == "__main__":
-    print(ans("Write a Python function to reverse a string"))
+    print(ans("hi how are u "))

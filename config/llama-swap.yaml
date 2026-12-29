@@ -14,8 +14,8 @@ models:
     cmd: llama-server --port ${PORT} -hf bartowski/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M -c 4096
     ttl: 120
 
-  "baseline": llama-server --port ${PORT} -hf bartowski/Qwen2.5-7B-Instruct-GGUF:Q4_K_M -c 4096
-    cmd:
+  "baseline": 
+    cmd: llama-server --port ${PORT} -hf bartowski/Qwen2.5-7B-Instruct-GGUF:Q4_K_M -c 4096
     ttl: 120
 
 groups:
